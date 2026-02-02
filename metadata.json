@@ -1,0 +1,7 @@
+{
+  "name": "Arkayuga Events - Professional Event Planning",
+  "description": "Arkayuga Events is a premium event management and planning company specializing in corporate events, weddings, social celebrations, and brand activations with a focus on creativity and flawless execution.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
